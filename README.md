@@ -16,39 +16,44 @@ Course Project	Lab 2 – Personal Expense Tracker
 
 2. Technology Stack
    The application was developed using the following technologies:
-   Technology	Purpose
-   Kotlin	Primary programming language
-   Android Studio	Development environment
-   Jetpack Compose	Declarative user interface
-   Material 3	UI components and design system
-   Room Database	Local data persistence
-   ViewModel	UI-related state management
-   StateFlow	Reactive UI state updates
-   Kotlin Flow	Asynchronous data observation
-   Repository Pattern	Data access abstraction
-   Java Time API	Date calculations and formatting
+   Technology	                        Purpose
+   Kotlin	                     Primary programming language
+   Android Studio	               Development environment
+   Jetpack Compose	            Declarative user interface
+   Material 3	                  UI components and design system
+   Room Database	               Local data persistence
+   ViewModel	                  UI-related state management
+   StateFlow	                  Reactive UI state updates
+   Kotlin Flow	                  Asynchronous data observation
+   Repository Pattern	         Data access abstraction
+   Java Time API	               Date calculations and formatting
+
 3. Core Application Features
    3.1 Expense Management
 * Add new expense records.
 * Edit existing expense records.
 * Delete expense records.
 * Record expense amounts, categories, dates and optional notes.
+
   3.2 Date-Range Filtering
 * Filter expenses using a selected date range.
 * Display the total amount for filtered expenses.
 * Display the current month’s expense total.
 * Apply a personalised default date range on application launch.
+
   3.3 Date Picker
 * Select expense dates using Material 3 DatePickerDialog.
 * Display selected dates in the expense form.
 * Display expense dates in the expense list.
 * Automatically initialise the date picker with the personalised default date.
-  3.4 Delete and Undo
+
+   3.4 Delete and Undo
 * Delete existing expense records.
 * Display a Snackbar notification after deletion.
 * Restore deleted expenses using the Undo action.
 * Apply a personalised six-second undo period.
-  3.5 Offline Data Persistence
+
+   3.5 Offline Data Persistence
 * Store expense records locally using Room.
 * Retain records after application restart.
 * Preserve expense information across device rotation.
@@ -58,7 +63,8 @@ Course Project	Lab 2 – Personal Expense Tracker
    The application uses the matriculation number parameter:
    N = 2013
    The laboratory manual specifies three personalised parameters.
-   4.1 Default Date Range (K)
+
+    4.1 Default Date Range (K)
    Formula:
    K = 1 + (N mod 6)
    Calculation:
@@ -83,6 +89,8 @@ Calculation:
 W = 3 + (2013 mod 6)
 W = 3 + 3
 W = 6 seconds
+
+
 Implementation: After deleting an expense, the application displays a Snackbar containing the message:
 Deleted. Undo (6s)
 Users can restore the deleted expense within the six-second undo period.
