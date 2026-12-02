@@ -17,16 +17,16 @@ Course Project	Lab 2 – Personal Expense Tracker
 2. Technology Stack
    The application was developed using the following technologies:
    Technology	                        Purpose
-   Kotlin	                     Primary programming language
-   Android Studio	               Development environment
-   Jetpack Compose	            Declarative user interface
-   Material 3	                  UI components and design system
-   Room Database	               Local data persistence
-   ViewModel	                  UI-related state management
-   StateFlow	                  Reactive UI state updates
-   Kotlin Flow	                  Asynchronous data observation
-   Repository Pattern	         Data access abstraction
-   Java Time API	               Date calculations and formatting
+   Kotlin-	                     Primary programming language
+   Android Studio-	            Development environment
+   Jetpack Compose-	            Declarative user interface
+   Material 3-	                  UI components and design system
+   Room Database-	               Local data persistence
+   ViewModel-	                  UI-related state management
+   StateFlow-	                  Reactive UI state updates
+   Kotlin Flow-	               Asynchronous data observation
+   Repository Pattern-	         Data access abstraction
+   Java Time API-	               Date calculations and formatting
 
 3. Core Application Features
    3.1 Expense Management
